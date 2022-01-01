@@ -1,5 +1,11 @@
 # Technical Design Document [Increment Game]
 
+## Content Version History
+| Time  | Ver | Author | Changes |
+| ------------- | ------------- | ------------- | ------------- |
+|   |   |   |   |
+|   |   |   |   |
+
 ## 1 Introduction
 ### 1.1 Purpose & Objective
 ### 1.2 Project Scope
