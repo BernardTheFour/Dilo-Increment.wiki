@@ -1,10 +1,10 @@
 # Technical Design Document [Increment Game]
 
 ## Content Version History
-| Time  | Ver | Author | Changes |
+| Time          |          Ver  |        Author |       Changes |
 | ------------- | ------------- | ------------- | ------------- |
-|   |   |   |   |
-|   |   |   |   |
+| 17 Dec 2021   |        0.0    |    Bernard    | Initail Push  |
+| 01 Jan 2022    | 0.1           |     Bernard   | Menambahkan fitur save/load ke local |
 
 ## 1 Introduction
 ### 1.1 Purpose & Objective
