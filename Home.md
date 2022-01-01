@@ -9,22 +9,22 @@
 ### 2.2 Tools Used
 | Users  | Tool | Use |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+|   |   |   |
+|   |   |   |
 
 ### 2.3 Engines & Middleware
 ### 2.4 File Format
 | Type  | Extension | Desc |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+|   |   |   |
+|   |   |   |
 
 ### 2.5 Technical Code
 2.5.1 Technical specification
 |   |   |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|   |   |   |
+|   |   |   |
 
 ## 3 Technical Feature
 ### 3.1 Fitur A
