@@ -14,7 +14,7 @@ Increment game adalah _idle-game_ dimana player/pemain melakukan tap/touch/sentu
 Increment game mentargetkan pemain kasual. Goal dari game ini adalah pemain mengumpulkan _Gold_ sebanyak-banyaknya dan membuka _achievement_. 
 
 ### 1.2 Project Scope
-Fitur dalam game ini adalah
+Fitur dalam game ini adalah:
 * _Gold_ bertambah ketika pemain melakukan touch pada koin
 * _Gold_ berkurang ketika pemain melakukan upgrade
 * Pendapatan _Gold_/touch bertambah ketika pemain melakukan upgrade
@@ -23,7 +23,7 @@ Fitur dalam game ini adalah
 
 ## 2 Technical Overview
 ### 2.1 Target System Requirements
-**Platform/OS**: Android 11
+**Platform/OS**: Android 11\
 **RAM**: 3GB
 
 ### 2.2 Tools Used
@@ -44,7 +44,7 @@ Game akan dibuat dengan menggunakan Unity2D game engine. Fitur _cloud saving_ ak
 | Scripts | .cs | Game code |
 
 ### 2.5 Technical Code
-2.5.1 Technical specification
+**2.5.1 Technical specification**\
 |   |   |
 | ------------- | ------------- |
 | Platform | Android |
@@ -53,19 +53,21 @@ Game akan dibuat dengan menggunakan Unity2D game engine. Fitur _cloud saving_ ak
 
 ## 3 Technical Feature
 ### 3.1 Save/Load Lokal
-3.1.1	Implementasi 1 - PlayerPref
+**3.1.1	Implementasi 1 - PlayerPref**\
 Menggunakan **PlayerPref** untuk melakukan _read/write_ ke penyimpanan lokal
 
-3.1.2	Implementasi 2 - Json Utility
+**3.1.2	Implementasi 2 - Json Utility**\
 Menggunakan **Json Utility** untuk meng-_convert_ sebuah kelas yang di _serialize_ untuk dapat disimpan di PlayerPref
 
-3.1.2	Selected Implementation
+**3.1.2	Selected Implementation**\
 PlayerPref dan Json merupakan fitur yang dimiliki Unity untuk menyimpan sebuah progress dalam game
 
 ### 3.2 Firebase Cloud Save
-3.2.1 Solution 1  
-3.2.2 Solution 2
-3.2.3 Selected Implementation
+**3.2.1 Solution 1**\
+
+**3.2.2 Solution 2**\
+
+**3.2.3 Selected Implementation**\
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
@@ -79,6 +81,7 @@ PlayerPref dan Json merupakan fitur yang dimiliki Unity untuk menyimpan sebuah p
 | Domain Name  |   |   |
 | Username  |   |   |
 | Password  |   |   |
+
 ### 5.2 Database	
 | Item  | Value | Note |
 | ------------- | ------------- | ------------- |
@@ -88,6 +91,7 @@ PlayerPref dan Json merupakan fitur yang dimiliki Unity untuk menyimpan sebuah p
 | Server Password  |   |   |
 | DB Username  |   |   |
 | DDB Password  |   |   |
+
 ### 5.3 Other
 | Item  | Value | Note |
 | ------------- | ------------- | ------------- |
@@ -98,9 +102,10 @@ PlayerPref dan Json merupakan fitur yang dimiliki Unity untuk menyimpan sebuah p
 
 ## 6 Reusable Codes
 ### 6.1 Modul User Data Manager
-6.1.1 Description
+**6.1.1 Description**\
 Modul ini digunakan untuk melakukan save/load progress pemain ke lokal dan cloud.
-6.1.2 How to Use
+
+**6.1.2 How to Use**\
 Panggil method Save(uploadToCloud: false) jika ingin save hanya ke lokal.
 Panggil method Save(uploadToCloud: true) jika ingin save ke cloud juga
 Panggil method Load() jika ingin load save data ke dalam game
