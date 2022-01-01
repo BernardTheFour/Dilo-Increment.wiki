@@ -5,11 +5,26 @@
 ### 1.2 Project Scope
 
 ## 2 Technical Overview
+### 2.1 Target System Requirements
 ### 2.2 Tools Used
+| Users  | Tool | Use |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+
 ### 2.3 Engines & Middleware
 ### 2.4 File Format
+| Type  | Extension | Desc |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+
 ### 2.5 Technical Code
 2.5.1 Technical specification
+|   |   |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 ## 3 Technical Feature
 ### 3.1 Fitur A
@@ -28,8 +43,28 @@
 
 ## 5 Administrative Data
 ### 5.1 Server		
+| Item  | Value | Note |
+| ------------- | ------------- | ------------- |
+| Host IP  |   |   |
+| Domain Name  |   |   |
+| Username  |   |   |
+| Password  |   |   |
 ### 5.2 Database	
+| Item  | Value | Note |
+| ------------- | ------------- | ------------- |
+| Host IP  |   |   |
+| Domain Name  |   |   |
+| Server Username  |   |   |
+| Server Password  |   |   |
+| DB Username  |   |   |
+| DDB Password  |   |   |
 ### 5.3 Other
+| Item  | Value | Note |
+| ------------- | ------------- | ------------- |
+| Google Store Account  |   |   |
+| Apple Developer ID  |   |   |
+| Username  |   |   |
+| Password  |   |   |
 
 ## 6 Reusable Codes
 ### 6.1 Modul A
@@ -39,4 +74,3 @@
 
 ## 7 Other Notes
  
-
