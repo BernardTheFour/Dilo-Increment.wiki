@@ -64,10 +64,10 @@ PlayerPref dan Json merupakan fitur yang dimiliki Unity untuk menyimpan sebuah p
 
 ### 3.2 Firebase Cloud Save
 **3.2.1 Solution 1**\
+Menggunakan Firebase untuk melakukan save ke dalam cloud.
 
-**3.2.2 Solution 2**\
-
-**3.2.3 Selected Implementation**\
+**3.2.2 Selected Implementation**\
+Firebase merupakan fitur yang dimiliki Unity untuk menyimpan sebuah progress dalam game
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
