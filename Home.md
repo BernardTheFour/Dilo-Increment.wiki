@@ -5,7 +5,7 @@
 | ------------- | ------------- | ------------- | ------------- |
 | 17 Dec 2021   |        0.0    |    Bernard    | Initial Push  |
 | 01 Jan 2022    | 0.1           |     Bernard   | Menambahkan fitur save/load ke local |
-| 00 Jan 2022    | 0.2           |     Bernard   | Menambahkan fitur save/load ke firebase |
+| 02 Jan 2022    | 0.2           |     Bernard   | Menambahkan fitur save/load ke firebase |
 
 ## 1 Introduction
 Increment game adalah _idle-game_ dimana player/pemain melakukan tap/touch/sentuh untuk mendapatkan koin yang bernama _Gold_. _Gold_ tersebut digunakan untuk melakukan upgrade yang nantinya dapat meningkatkan pemasukan _Gold_.
@@ -71,6 +71,7 @@ Firebase merupakan fitur yang dimiliki Unity untuk menyimpan sebuah progress dal
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
+
 ### 4.2 Activity Diagram
 
 ## 5 Administrative Data
