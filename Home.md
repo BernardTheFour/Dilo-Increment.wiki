@@ -71,8 +71,10 @@ Firebase merupakan fitur yang dimiliki Unity untuk menyimpan sebuah progress dal
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
+![](https://github.com/BernardTheFour/Dilo-Increment/blob/Dilo-Setup-and-Fire-Analytics/Increment%20Class%20Diagram.jpg)
 
 ### 4.2 Activity Diagram
+![](https://github.com/BernardTheFour/Dilo-Increment/blob/Dilo-Setup-and-Fire-Analytics/Increment%20Activity%20Diagram.jpg)
 
 ## 5 Administrative Data
 ### 5.1 Server		
